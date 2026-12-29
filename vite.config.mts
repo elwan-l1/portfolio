@@ -14,7 +14,12 @@ export default defineConfig({
     nitro({
       compressPublicAssets: true,
       serverDir: "./server",
-      routeRules: { "/api/status": { cache: { maxAge: 30, swr: true } } },
+      routeRules: {
+        "/api/status": { cache: { maxAge: 30, swr: true } },
+        "/l1/install.sh": {
+          redirect: "https://raw.githubusercontent.com/elwan-l1/l1/main/install.sh",
+        },
+      },
     }),
     viteReact(),
   ],

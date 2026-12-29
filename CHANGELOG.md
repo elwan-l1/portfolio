@@ -6,6 +6,10 @@ section below as the GitHub release notes.
 
 ## [Unreleased]
 
+### Added
+
+- `/l1/install.sh` redirects to the l1 install script on GitHub.
+
 ## [4.0.4] - 2026-12-29
 
 ### Changed
