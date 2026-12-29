@@ -37,7 +37,7 @@ export const SIZES: Record<CardSize, { label: string; width: number }> = {
 export const MAX_TITLE = 40;
 export const MAX_ITEMS = 30;
 export const MAX_ITEM = 40;
-export const MAX_ART = 120;
+export const MAX_ART = 200;
 
 export const TEXT = {
   cards: "Cards",

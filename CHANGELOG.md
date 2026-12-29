@@ -6,6 +6,16 @@ section below as the GitHub release notes.
 
 ## [Unreleased]
 
+## [4.0.3] - 2026-12-29
+
+### Added
+
+- 404 page with a cell tower drawn in text.
+
+### Changed
+
+- Card art can be up to 200 cells wide or tall, up from 120.
+
 ## [4.0.2] - 2026-10-20
 
 ### Added
@@ -50,7 +60,8 @@ Full rewrite of the portfolio.
 
 - Rate limits on auth and blog views per client, and cross site server calls blocked.
 
-[Unreleased]: https://github.com/elwan-l1/portfolio/compare/v4.0.2...HEAD
+[Unreleased]: https://github.com/elwan-l1/portfolio/compare/v4.0.3...HEAD
+[4.0.3]: https://github.com/elwan-l1/portfolio/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/elwan-l1/portfolio/compare/v4.0.1...v4.0.2
 [4.0.1]: https://github.com/elwan-l1/portfolio/compare/v4.0.0...v4.0.1
 [4.0.0]: https://github.com/elwan-l1/portfolio/compare/v3.0.0...v4.0.0
