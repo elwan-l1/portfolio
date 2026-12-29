@@ -6,6 +6,8 @@ section below as the GitHub release notes.
 
 ## [Unreleased]
 
+## [4.0.5] - 2026-12-29
+
 ### Added
 
 - `/l1/install.sh` redirects to the l1 install script on GitHub.
@@ -75,7 +77,8 @@ Full rewrite of the portfolio.
 
 - Rate limits on auth and blog views per client, and cross site server calls blocked.
 
-[Unreleased]: https://github.com/elwan-l1/portfolio/compare/v4.0.4...HEAD
+[Unreleased]: https://github.com/elwan-l1/portfolio/compare/v4.0.5...HEAD
+[4.0.5]: https://github.com/elwan-l1/portfolio/compare/v4.0.4...v4.0.5
 [4.0.4]: https://github.com/elwan-l1/portfolio/compare/v4.0.3...v4.0.4
 [4.0.3]: https://github.com/elwan-l1/portfolio/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/elwan-l1/portfolio/compare/v4.0.1...v4.0.2
