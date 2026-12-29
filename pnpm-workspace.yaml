@@ -3,3 +3,8 @@ allowBuilds:
   esbuild: true
   prisma: true
   sharp: false
+
+# prisma 7 pins versions with known vulnerabilities
+overrides:
+  "@prisma/config>effect": ^3.22.6
+  "prisma>mysql2": ^3.27.0

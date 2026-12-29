@@ -6,6 +6,17 @@ section below as the GitHub release notes.
 
 ## [Unreleased]
 
+## [4.0.4] - 2026-12-29
+
+### Changed
+
+- All packages and GitHub Actions updated, including Nitro 3 stable and Pretext 1.0. Prisma stays on
+  7 until version 8 is stable for MySQL.
+
+### Security
+
+- Every known vulnerability in the dependencies fixed.
+
 ## [4.0.3] - 2026-12-29
 
 ### Added
@@ -60,7 +71,8 @@ Full rewrite of the portfolio.
 
 - Rate limits on auth and blog views per client, and cross site server calls blocked.
 
-[Unreleased]: https://github.com/elwan-l1/portfolio/compare/v4.0.3...HEAD
+[Unreleased]: https://github.com/elwan-l1/portfolio/compare/v4.0.4...HEAD
+[4.0.4]: https://github.com/elwan-l1/portfolio/compare/v4.0.3...v4.0.4
 [4.0.3]: https://github.com/elwan-l1/portfolio/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/elwan-l1/portfolio/compare/v4.0.1...v4.0.2
 [4.0.1]: https://github.com/elwan-l1/portfolio/compare/v4.0.0...v4.0.1
